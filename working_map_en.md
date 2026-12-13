@@ -1,4 +1,4 @@
-# WORKING MAP: MODEL OF THE PHENOMENON AND MONOPHENOMENALISM
+# Working Map: Model of the Phenomenon and Monophenomenalism
 
 A guide to understanding, investigating, and applying two philosophical works  
 Author of the original works and their explanatory notes: Roman Dudnikov  
@@ -22,7 +22,7 @@ The guide includes thematic examples, open questions, and 58 diagnostic checks t
 
 **Keywords:** Model of the Phenomenon; monophenomenalism; working map; philosophical methodology; interpretation; conceptual analysis; critical inquiry; philosophy of experience; artificial intelligence.
 
-# PART I. FOUNDATIONS FOR READING AND SOURCE MATERIALS
+# Part I. Foundations for reading and source materials
 
 ## 1. The two original works and this map
 
@@ -235,7 +235,7 @@ The thematic cases in Model of the Phenomenon are examples of inquiry, not exhau
 
 **12.5. No compulsory unmasking [R; informed by AN].** An inquiry may clarify the structure of a statement **without** discovering a hidden independent ground, dissolving a problem, or deriving a new conclusion. When a particular premise is the express object of analysis, the result should be shown. Otherwise, failure to “dissolve” a problem does not make the inquiry unsuccessful. The example in II.8.13 illustrates a legitimate result in which no ontological violation is found.
 
-# PART II. DETAILED MAP OF MODEL OF THE PHENOMENON
+# Part II. Detailed map of Model of the Phenomenon
 
 A detailed reference guide for reading, applying, and criticizing Model of the Phenomenon by Roman Dudnikov. It distinguishes the original work, explanatory notes, editorial interpretations, and independent criticism.
 
@@ -569,7 +569,7 @@ All the areas below are **fields of application**, not scientific theories prove
 **Question from within the model:** “What distinctions and norms make it possible to say ‘true,’ ‘mistaken,’ ‘verified,’ or ‘measured’?”  
 **Avoid:** granting the model immunity from criticism, equating consistency with proven ontological truth, or ignoring the actual robustness of scientific practices.
 
-### 9.7. The Other [E: group 7]
+### 9.7. The other [E: group 7]
 
 **Topics:** development; progress; novelty; culture; society; power; artificial intelligence; learning; history; creativity.
 
@@ -731,7 +731,7 @@ When consulting (A) directly, semantic sections are more reliable than paragraph
 
 In reviewing an internal exposition, the reader should check that it does not require an independent entity or agent, temporal sequence of production, hidden cause, or other foundation of the phenomenon. This marks the boundaries of the adopted mode of inquiry, not a pre-established proof that every alternative philosophy is false.
 
-# PART III. DETAILED MAP OF THE POSITION OF MONOPHENOMENALISM
+# Part III. Detailed map of the position of monophenomenalism
 
 ## 1. Purpose of this part and the position's independence from the full vocabulary of the model
 
@@ -851,7 +851,7 @@ Accuracy matters more than reputational agreement or rhetorical victory. The sta
 
 For orientation, use the source's own section headings: starting proposition, motivation for adopting the position, limits of justification, relations to scientific and practical descriptions, comparisons, objections, and the status of implications. A reference such as “Section 7.4” is meaningful where the edition used has that structure; file-specific paragraph indexes are not part of the philosophical content.
 
-# PART IV. GUIDE TO WORKING WITH THE TWO ORIGINAL TEXTS
+# Part IV. Guide to working with the two original texts
 
 ## 1. Shared glossary: checking both positive and negative attributions
 

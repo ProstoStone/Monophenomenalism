@@ -1048,7 +1048,7 @@ The main text does not have to be read sequentially. For navigation, a list of i
 The list is followed by a one-line formulation of the model, illustrative examples, and an examination of the model through dreaming, doubt, and other universes. The reader can choose topics to explore in whatever order is convenient.
 The model is sufficient in itself: it can be understood on its own terms. The questions discussed in the text can be clarified by rereading the model or by applying it as a tool.
 The structure of the model reflects the phenomenon it describes and simultaneously includes the model itself as part of that phenomenon. The model does not attempt to take the reader or itself beyond the phenomenon, or to separate either from it. The reader is within the phenomenon being described.
-Main Text
+Main text
 Model of the Phenomenon
 1.	Everything is one phenomenon.
 2.	The phenomenon is sensory experiencing.
@@ -1065,7 +1065,7 @@ The model’s terms, in the meanings they acquire within its framework, do not d
 5.	Structuring — how concepts exist as experience.
 6.	Experience — the phenomenon structured through concepts.
 Everything that follows does not modify the model; it represents the result of applying it to the phenomenon being described.
-List of Implications
+List of implications
 Below are examples of applying the model to various questions in the form of brief statements grouped into seven topics and their subtopics. They are discussed in the main text in the same order. The purpose of the list is not to answer every question, but to show how such questions can be investigated through the model. These items describe how a question takes shape within the phenomenon and what follows from accepting the model. Their status is that of interpretations within the model, not proven claims about the phenomenon.
 1. Being
 1.1 The phenomenon is closed and contains only itself
@@ -1160,7 +1160,7 @@ Below are examples of applying the model to various questions in the form of bri
 6.10 Science is the conceptualization of the phenomenon
 6.11 A theory is a concept made up of concepts
 6.12 Understanding is correspondence among concepts
-7. The Other
+7. The other
 7.1 Development develops nothing
 7.2 Progress is a concept of measurement
 7.3 Novelty exists through the concept of change
@@ -1171,7 +1171,7 @@ Below are examples of applying the model to various questions in the form of bri
 7.8 Learning is the refinement of concepts
 7.9 History is a concept of the world’s past
 7.10 Creativity is the conceptualization of experiencing
-Discussion of the Implications
+Discussion of the implications
 1. Being
 Being is that which is. Being is not separate from the phenomenon: everything that is, is the phenomenon.
 1.1 The phenomenon is closed and contains only itself
@@ -1477,7 +1477,7 @@ Science structures the phenomenon into experience through the concept of causali
 A theory is a concept composed of other concepts, describing how they are structured in experience and how they relate to one another (1.2.8). A theory exists through the concepts that form it (1.2.6).
 6.12 Understanding is correspondence among concepts
 Understanding is correspondence between the concept of a theory and the concept of experience. Just as Model of the Phenomenon is an understanding of the phenomenon—a concept of the structure of the phenomenon through concepts—concepts correspond to experience, and experience exists as their combination (1.2.8). A consistent combination of concepts is understanding.
-7. The Other
+7. The other
 The other is usually understood as another consciousness, another person, or that which is not the “I.”
 The “I” and the “other” are one concept of a boundary, distinguished by direction (1.3.2). As with “here” and “there” (1.4.4), and subject and object (2.2), there is no “I” without the “other,” and no “other” without the “I.”
 The other is not only a person. The other is everything that is not the “I”: time, a collective, something new, or something created.
@@ -1511,7 +1511,7 @@ Creativity is the expression of distinguished experiencing. Experiencings distin
 Creativity is not creation. Creation presupposes that something appears out of nothing. Creativity is the restructuring of distinctions.
 The Model of the Phenomenon itself exists as creativity: the structuring of concepts in experience. It creates nothing new; it exists as a combination of concepts.
 For example, the colors experienced are distinguished through the concepts of the sun, sky, sea, and horizon. They combine with many other concepts: subject, self, observation, temperature, and time of day. This is the experience “I see a sunset.” Experience exists as a combination of concepts: the word “sunset,” images on canvas, and any other concepts corresponding to these experiencings. Creativity is the restructuring of combinations of concepts.
-The Model in One Line, with Examples
+The model in one line, with examples
 … Phenomenon = Experiencing ⇄ Distinction ⇄ Concept ⇄ Experience = Phenomenon …
 Each item is the same phenomenon, distinguished according to the model. The ellipses indicate that the formulation has neither beginning nor end. The arrows indicate that each element exists through another.
 To work with the model, it is sufficient to examine experiencing, distinction, concept, and experience in the object of inquiry.
@@ -1524,7 +1524,7 @@ Example: “Philosopher”
 … Phenomenon “philosopher” = Experiencing “love of wisdom” ⇄ Distinction “direction from lack of clarity toward clarity” ⇄ Concept “striving for clarity” ⇄ Experience “striving for clarity as the ‘I’” = Phenomenon “philosopher” …
 The “Experiencing” items in these examples already consist of concepts, since distinctions within sensory experiencing are already concepts. There is no beginning within the phenomenon; therefore, any attempt to untangle the knot amounts to explaining some concepts through others.
 The model does not set rigid limits on how anything must be explored. But it can serve as a tool for checking the implications derived through it, and it can also be applied to itself. It is formulated to make it possible to look at a familiar phenomenon from another position.
-Illustrative Examples of the Model: Light, Noise, and Film
+Illustrative examples of the model: light, noise, and film
 Example: Light
 There is a single experiencing, like white light containing all colors. The distinction of colors exists as colored combinations; combinations of colors structure the light into an image.
 The light does not change because colors are distinguished within it. Colors are not added to the light; they are the light as distinguished.
@@ -1559,7 +1559,7 @@ A model derived from the example:
 3.	Distinctions within the image exist as objects.
 4.	Objects structure the image into a plot.
 5.	A plot is a film structured by objects.
-Testing the Model: Dreaming, Doubt, and Other Universes
+Testing the model: dreaming, doubt, and other universes
 Test: Dreaming
 In a dream, everything is the dream.
 The dream is sensory experiencing.
@@ -1575,7 +1575,7 @@ A distinction within sensory experiencing is a concept.
 The concept structures doubt into experience.
 Doubt is experience structured through concepts.
 If one doubts everything, including the model, the model remains applicable. Not because it “withstands” doubt, but because doubt does not go beyond the phenomenon described through the model. The one who doubts is also a concept (2.2.1). Doubt exists as a phenomenon.
-Test: Other Universes
+Test: Other universes
 The existence of other universes can be perceived only through sensory experiencing, even if their existence is a conceptual supposition. Without distinguishing the concepts themselves, there is no experience of other universes. But the presence of such experience is the phenomenon, and it exists as described by the model, even if the laws of another universe are different.
 Another universe is not a way of moving the concept of the subject of this universe into another one. The phenomenon is experiencing without an experiencer. Accordingly, another universe is not something different from the phenomenon, but the experiencing, within the phenomenon, of the concept of another universe, with or without the concept of a subject.
 Dreaming, doubt, and other universes are considered tests of the model’s closure. If something can be outside the phenomenon, then it does not appear, and therefore there is no such thing. But if something exists, it is the phenomenon.
