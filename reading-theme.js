@@ -33,12 +33,12 @@
       contents:'Contents',settings:'Reading settings',close:'Close',theme:'Theme',light:'Light',sepia:'Sepia',dark:'Dark',
       lightTheme:'Light theme',darkTheme:'Dark theme',font:'Typeface',serif:'Serif',book:'Book',sans:'Sans-serif',
       size:'Text size',minus:'Decrease text size',plus:'Increase text size',spacing:'Line spacing',compact:'Compact',normal:'Normal',wide:'Roomy',
-      reset:'Reset settings',parts:'Parts',part:'Part',chapter:'Chapters in this part',full:'Complete contents',top:'Beginning of this part'
+      reset:'Reset settings',parts:'Parts',part:'Part',chapter:'Chapters in this part',full:'Complete contents',top:'Beginning of this part',previous:'Previous part',next:'Next part',returnList:'Back to the list of implications'
     }:{
       contents:'Оглавление',settings:'Настройки чтения',close:'Закрыть',theme:'Тема',light:'Светлая',sepia:'Сепия',dark:'Тёмная',
       lightTheme:'Светлая тема',darkTheme:'Тёмная тема',font:'Шрифт',serif:'С засечками',book:'Книжный',sans:'Без засечек',
       size:'Размер текста',minus:'Уменьшить размер текста',plus:'Увеличить размер текста',spacing:'Межстрочный интервал',compact:'Плотный',normal:'Обычный',wide:'Свободный',
-      reset:'Сбросить настройки',parts:'Части работы',part:'Часть',chapter:'Главы этой части',full:'Полное содержание',top:'Начало этой части'
+      reset:'Сбросить настройки',parts:'Части работы',part:'Часть',chapter:'Главы этой части',full:'Полное содержание',top:'Начало этой части',previous:'Предыдущая часть',next:'Следующая часть',returnList:'Назад к списку следствий'
     };
     function el(tag,cls,text){
       var x=document.createElement(tag);if(cls)x.className=cls;if(text!=null)x.textContent=text;return x;
@@ -67,6 +67,7 @@
     }
     var oldContents=document.querySelector('details');
     var icons={
+      previous:'<path d="M15 5l-7 7 7 7"/>',next:'<path d="M9 5l7 7-7 7"/>',
       home:'<path d="M3 11 12 4l9 7M5 10v10h5v-6h4v6h5V10"/>',
       contents:'<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>',
       settings:'<path d="M4 6h16M4 12h16M4 18h16M8 4v4M16 10v4M10 16v4"/>',
@@ -85,12 +86,23 @@
       back.replaceChildren(icon('home'),el('span','reader-visually-hidden',original));
     }
     var controls=el('div','reader-controls');
+    var match=location.pathname.match(/\/(model|monophenomenalism|working_map)(_en)?-([123])\.html$/);
+    function partControl(direction,delta){
+      var b=button('',t[direction],'reader-part-arrow');b.append(icon(direction));
+      var number=match?Number(match[3])+delta:0;
+      b.disabled=!match||number<1||number>3;
+      if(!b.disabled)b.addEventListener('click',function(){
+        location.assign(match[1]+(match[2]||'')+'-'+number+'.html');
+      });
+      return b;
+    }
+    var previous=partControl('previous',-1),next=partControl('next',1);
     var contentsButton=button('',t.contents,'reader-contents');contentsButton.append(icon('contents'));
     var minus=button('−',t.minus,'reader-size'),fontButton=button('A',t.font,'reader-type'),plus=button('+',t.plus,'reader-size');
     var settingsButton=button('',t.settings,'reader-more');settingsButton.append(icon('settings'));
     themeButton.classList.add('reader-button');themeButton.replaceChildren(icon('theme'));themeButton.hidden=false;
     var sizeValue=el('output','reader-visually-hidden');sizeValue.setAttribute('aria-live','polite');
-    controls.append(contentsButton,minus,fontButton,plus,themeButton,settingsButton,sizeValue);toolbar.append(controls);
+    controls.append(previous,next,contentsButton,minus,fontButton,plus,themeButton,settingsButton,sizeValue);toolbar.append(controls);
     var progress=el('div','reader-progress');progress.setAttribute('aria-hidden','true');progress.append(el('span'));toolbar.append(progress);
     var resizePending=false;
     function updateGeometry(){
@@ -156,7 +168,6 @@
     }
     addEventListener('storage',function(e){if(e.key===null||Object.keys(keys).some(function(k){return keys[k]===e.key;})){state=load();update(false);}});
     var contents=makePanel('mf-reader-contents',t.contents,contentsButton),nav=contents.node;
-    var match=location.pathname.match(/\/(model|monophenomenalism|working_map)(_en)?-([123])\.html$/);
     if(match){
       var partsLabel=el('p','reader-label',t.parts),parts=el('nav','reader-parts');parts.setAttribute('aria-label',t.parts);
       for(var i=1;i<=3;i++){
@@ -189,6 +200,45 @@
       outline.querySelectorAll('a').forEach(function(a){var link=new URL(a.href,location.href);if(link.pathname===location.pathname&&link.hash&&link.hash===location.hash)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});
     }
     addEventListener('hashchange',currentOutline);currentOutline();
+    // A one-use, same-tab handoff only for an intentional click in the first
+    // part's implication list. Ordinary deep links never create a return button.
+    var handoffKey='mf-reader-consequence-return';
+    var record=null;
+    try{
+      var saved=sessionStorage.getItem(handoffKey);
+      sessionStorage.removeItem(handoffKey);
+      if(saved)record=JSON.parse(saved);
+    }catch(e){}
+    function sameDocument(a,b){return a.origin===b.origin&&a.pathname===b.pathname&&a.search===b.search;}
+    if(match&&match[1]==='model'&&match[3]==='1'){
+      document.addEventListener('click',function(e){
+        var a=e.target.closest&&e.target.closest('a.consequence-link[id]');
+        if(!a||!e.isTrusted||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.hasAttribute('download')||(a.target&&a.target!=='_self'))return;
+        var target=new URL(a.href,location.href),from=new URL(location.href);
+        if(target.origin!==from.origin||target.pathname!==from.pathname.replace(/-1\.html$/,'-2.html')&&target.pathname!==from.pathname.replace(/-1\.html$/,'-3.html')||!/^#consequence-[0-9-]+$/.test(target.hash))return;
+        var fallback=new URL(from.href);fallback.hash=a.id;
+        try{
+          sessionStorage.setItem(handoffKey,JSON.stringify({at:Date.now(),source:from.href,target:target.href,fallback:fallback.href}));
+        }catch(e){}
+      });
+    }else if(match&&match[1]==='model'&&record){
+      try{
+        var age=Date.now()-record.at,source=new URL(record.source),destination=new URL(record.target),fallback=new URL(record.fallback),prior=new URL(document.referrer),here=new URL(location.href);
+        if(age>=0&&age<30000&&destination.href===here.href&&source.origin===here.origin&&source.pathname===here.pathname.replace(/-[23]\.html$/,'-1.html')&&sameDocument(source,prior)&&sameDocument(source,fallback)&&/^#consequence-list-[0-9-]+$/.test(fallback.hash)&&/^#consequence-[0-9-]+$/.test(here.hash)&&document.getElementById(here.hash.slice(1))&&!document.getElementById('mf-portal-return')){
+          var circle=el('a','mf-consequence-return');circle.id='mf-consequence-return';circle.href=fallback.href;
+          circle.setAttribute('aria-label',t.returnList);circle.title=t.returnList;
+          circle.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+          document.body.append(circle);
+          circle.addEventListener('click',function(e){
+            if(e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey&&history.length>1){
+              e.preventDefault();history.back();
+            }
+          });
+          addEventListener('pagehide',function(){circle.remove();},{once:true});
+          addEventListener('hashchange',function(){if(location.hash!==here.hash)circle.remove();});
+        }
+      }catch(e){}
+    }
     update(false);updateGeometry();
   });
 }());

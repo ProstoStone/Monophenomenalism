@@ -95,7 +95,7 @@ body .reading-toolbar .back:hover,.reader-button:hover,.reading-toolbar .theme-t
 .reader-button[aria-expanded="true"],.reader-button[aria-pressed="true"],.reader-button[aria-current="page"],.theme-toggle[aria-expanded="true"]{
   border-color:var(--reader-accent);background:var(--reader-control);box-shadow:inset 0 0 0 1px var(--reader-accent)
 }
-.reader-button:disabled{opacity:.42;cursor:default}
+.reader-button:disabled{opacity:.42;cursor:default;pointer-events:none}
 .reader-button[hidden],.reading-toolbar .theme-toggle[hidden],.reader-panel[hidden]{display:none!important}
 .reader-button.reader-type{font-size:17px;font-weight:600;letter-spacing:-.03em}
 .reader-button.reader-size{font-size:21px;font-weight:400}
@@ -136,10 +136,18 @@ body .reading-toolbar .back:hover,.reader-button:hover,.reading-toolbar .theme-t
   .reader-panel .reader-parts .reader-button{width:100%}
   .reader-panel .reader-outline a{min-height:40px;padding-block:9px}
 }
+/* Keep all nine controls in one row even at a 320px viewport. */
+@media(max-width:380px){
+  body .reading-toolbar,.reader-controls{gap:3px}
+  body .reading-toolbar .back,.reader-controls .reader-button,.reader-controls .theme-toggle{
+    width:min(36px,calc((100vw - 48px)/9));min-width:0
+  }
+  .reader-controls{margin-inline-start:auto}
+}
 @media print{
   html[data-theme],html[data-theme] body,html body{color-scheme:light;background:#fff;color:#222}
   html[data-theme] body *{color:inherit!important;background:transparent!important;border-color:#ccc!important}
-  .reading-toolbar,.reader-panel,#mf-portal-return{display:none!important}
+  .reading-toolbar,.reader-panel,#mf-portal-return,#mf-consequence-return{display:none!important}
   body{max-width:none;padding:0}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
@@ -154,3 +162,6 @@ body a.consequence-link::after{
 }
 body a.consequence-link:focus-visible{outline:2px solid var(--reader-accent);outline-offset:3px}
 .consequence-anchor-alias{display:inline}
+
+/* Same frosted control as the cross-project return, scoped to list visits. */
+html body>a#mf-consequence-return.mf-consequence-return{all:initial!important;box-sizing:border-box!important;position:fixed!important;top:auto!important;right:auto!important;left:calc(32px + env(safe-area-inset-left, 0px))!important;bottom:calc(32px + env(safe-area-inset-bottom, 0px))!important;z-index:2147483647!important;display:grid!important;place-items:center!important;width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;max-width:44px!important;max-height:44px!important;padding:0!important;margin:0!important;border-radius:50%!important;border:1px solid rgba(225,225,225,.32)!important;background:rgba(70,70,70,.25)!important;-webkit-backdrop-filter:blur(10px) saturate(100%)!important;backdrop-filter:blur(10px) saturate(100%)!important;color:#fff!important;box-shadow:0 2px 10px #0005!important;cursor:pointer!important;text-decoration:none!important;touch-action:manipulation!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important}html body>a#mf-consequence-return.mf-consequence-return svg{display:block!important;width:22px!important;height:22px!important;max-width:none!important;margin:0!important;padding:0!important;color:inherit!important;filter:drop-shadow(0 1px 1px #000b) drop-shadow(0 0 1px #0008)!important;overflow:visible!important}html body>a#mf-consequence-return.mf-consequence-return:hover{background:rgba(70,70,70,.39)!important}html body>a#mf-consequence-return.mf-consequence-return:focus-visible{outline:2px solid #fff!important;outline-offset:3px!important;box-shadow:0 0 0 6px #484848,0 2px 10px #0005!important}
