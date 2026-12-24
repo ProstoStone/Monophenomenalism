@@ -101,8 +101,8 @@ Identify the edition actually consulted. Quotations, explanatory notes, independ
 
 ## Related projects — navigation, not original works
 
-- [Project catalogue — RU](https://prostostone.github.io/projects/)
-- [Project catalogue — EN](https://prostostone.github.io/projects/#en)
+- [All projects — RU](https://prostostone.github.io/)
+- [All projects — EN](https://prostostone.github.io/#en)
 - [Ecosystem machine index](https://prostostone.github.io/llms.txt)
 - [Map of meanings](https://prostostone.github.io/map/) — navigation and explanatory tool.
 - [Phenomenon / Явление](https://prostostone.github.io/yavlenie/) — supplementary explanatory articles and verbatim local editions of the primary works; cite the original editions for the original author's claims.
