@@ -23,7 +23,9 @@
             "https://prostostone.github.io/Monophenomenalism/model-2.html",
             "https://prostostone.github.io/Monophenomenalism/model-3.html"
           ],
-          "fullTextSha256": "b31881fd47c05787007b4e81e4a43d94610214be1de1122bc43a42a19c135e4f"
+          "fullTextSha256": "b31881fd47c05787007b4e81e4a43d94610214be1de1122bc43a42a19c135e4f",
+          "doi": "10.5281/zenodo.23251395",
+          "datePublished": "2026-10"
         },
         {
           "language": "en",
@@ -34,7 +36,9 @@
             "https://prostostone.github.io/Monophenomenalism/model_en-2.html",
             "https://prostostone.github.io/Monophenomenalism/model_en-3.html"
           ],
-          "fullTextSha256": "4d293916143c37ea4eb2dc380e885495fb1ddd25e00834bb3ef7d5191990c7b6"
+          "fullTextSha256": "4d293916143c37ea4eb2dc380e885495fb1ddd25e00834bb3ef7d5191990c7b6",
+          "doi": "10.5281/zenodo.23461875",
+          "datePublished": "2026-10"
         }
       ]
     },
@@ -55,7 +59,9 @@
             "https://prostostone.github.io/Monophenomenalism/monophenomenalism-2.html",
             "https://prostostone.github.io/Monophenomenalism/monophenomenalism-3.html"
           ],
-          "fullTextSha256": "7a0bb0ecb168de4bbe9f2ae265914e6612987781b933869c948dd7e49292561d"
+          "fullTextSha256": "7a0bb0ecb168de4bbe9f2ae265914e6612987781b933869c948dd7e49292561d",
+          "doi": "10.5281/zenodo.23375020",
+          "datePublished": "2026-10"
         },
         {
           "language": "en",
@@ -66,7 +72,9 @@
             "https://prostostone.github.io/Monophenomenalism/monophenomenalism_en-2.html",
             "https://prostostone.github.io/Monophenomenalism/monophenomenalism_en-3.html"
           ],
-          "fullTextSha256": "9b965a75df5f50bf3cc9ed9cee0fbbb5a530f1f0a3b30d419d7539da42c0833b"
+          "fullTextSha256": "9b965a75df5f50bf3cc9ed9cee0fbbb5a530f1f0a3b30d419d7539da42c0833b",
+          "doi": "10.5281/zenodo.23462332",
+          "datePublished": "2026-10"
         }
       ]
     },
@@ -87,7 +95,9 @@
             "https://prostostone.github.io/Monophenomenalism/working_map-2.html",
             "https://prostostone.github.io/Monophenomenalism/working_map-3.html"
           ],
-          "fullTextSha256": "c5cfce65fd42d6cacada28a62e582733a2ea3975f1bfb691e242150b33df30b2"
+          "fullTextSha256": "c5cfce65fd42d6cacada28a62e582733a2ea3975f1bfb691e242150b33df30b2",
+          "doi": "10.5281/zenodo.23650495",
+          "datePublished": "2026-10-25"
         },
         {
           "language": "en",
@@ -98,7 +108,9 @@
             "https://prostostone.github.io/Monophenomenalism/working_map_en-2.html",
             "https://prostostone.github.io/Monophenomenalism/working_map_en-3.html"
           ],
-          "fullTextSha256": "e1b673efdbe7f536506aa7b162cf4f5a9495c2769c0ec711d3dd6eda860e3151"
+          "fullTextSha256": "e1b673efdbe7f536506aa7b162cf4f5a9495c2769c0ec711d3dd6eda860e3151",
+          "doi": "10.5281/zenodo.23651632",
+          "datePublished": "2026-10-25"
         }
       ]
     }

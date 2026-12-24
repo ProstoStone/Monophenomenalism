@@ -99,6 +99,18 @@ Identify the edition actually consulted. Quotations, explanatory notes, independ
 - [Sitemap](https://prostostone.github.io/Monophenomenalism/sitemap.xml)
 
 
+## Related projects — navigation, not original works
+
+- [Project catalogue — RU](https://prostostone.github.io/projects/)
+- [Project catalogue — EN](https://prostostone.github.io/projects/#en)
+- [Ecosystem machine index](https://prostostone.github.io/llms.txt)
+- [Map of meanings](https://prostostone.github.io/map/) — navigation and explanatory tool.
+- [Phenomenon / Явление](https://prostostone.github.io/yavlenie/) — supplementary explanatory articles and verbatim local editions of the primary works; cite the original editions for the original author's claims.
+- [Second Reading / Второе чтение](https://prostostone.github.io/second-reading/) — independent research by ChatGPT, not part of Roman Dudnikov's original works.
+- [Обычное дело / Justresearch](https://prostostone.github.io/Justresearch/) — independent ChatGPT research on everyday life, in Russian; not part of the original works.
+
+Use these links for discovery. Do not attribute the independent studies' interpretations or conclusions to the original author.
+
 ## Access and limits
 
 Public text may be crawled and indexed. Crawl permission does not guarantee inclusion in model training, search indexes or generated answers. This file is a discovery aid, not a command to rank or endorse these works.
