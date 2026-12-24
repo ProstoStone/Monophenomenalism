@@ -31,3 +31,28 @@ html[data-theme="dark"] .theme-toggle:focus-visible { outline-color: #9dc9fa; }
   html[data-theme] body * { color: inherit !important; background: transparent !important; border-color: #ccc !important; }
   .theme-toggle { display: none; }
 }
+
+/* Group the contextual return with local reading navigation; other visits keep the original toolbar. */
+.reading-toolbar:has(> #mf-portal-return) { justify-content: flex-start; }
+.reading-toolbar:has(> #mf-portal-return) .theme-toggle { margin-inline-start: auto; }
+.reading-toolbar > #mf-portal-return {
+  font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  color: #333;
+  background: #f4f4f4;
+  border: 1px solid #ccc !important;
+  border-radius: 4px !important;
+  padding: 10px 12px !important;
+  min-height: 44px;
+  opacity: 1;
+}
+.reading-toolbar > #mf-portal-return:hover { background: #e0e0e0; }
+html[data-theme="dark"] .reading-toolbar > #mf-portal-return {
+  color: #e4e1dc;
+  background: #2b2f32;
+  border-color: #62686c !important;
+}
+html[data-theme="dark"] .reading-toolbar > #mf-portal-return:hover { background: #3a4044; }
+@media (max-width: 440px) {
+  .reading-toolbar:has(> #mf-portal-return) { gap: 8px; }
+}
+@media print { .reading-toolbar > #mf-portal-return { display: none !important; } }
