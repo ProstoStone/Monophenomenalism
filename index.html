@@ -103,24 +103,6 @@
     border: 0;
   }
 
-  /* Contextual portal return appears only on first entry from the portal. */
-  .lang-header:has(> #mf-portal-return) {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-  }
-  #mf-portal-return {
-    color: #eee !important;
-    background: #2a2a2a !important;
-    border: 1px solid #444 !important;
-    border-radius: 4px !important;
-    font: 500 14px/1.3 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
-    opacity: 1;
-  }
-  .lang-header > #mf-portal-return { order: 1; }
-  #en.lang-header:has(> #mf-portal-return) { padding-block-start: 12px; }
-  #mf-portal-return:hover { background: #333 !important; border-color: #666 !important; }
 </style>
 <link rel="canonical" href="https://prostostone.github.io/Monophenomenalism/index.html">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
@@ -175,7 +157,7 @@
   ]
 }
 </script>
-<script defer src="https://prostostone.github.io/portal-return.js"></script>
+<script defer src="https://prostostone.github.io/portal-return.js?v=floating-20261224"></script>
 </head>
 <body>
 
@@ -264,10 +246,5 @@
   <a href="https://prostostone.github.io/#en" lang="en">All projects ↗</a>
 </nav>
 
-<script>
-  /* Use the visible language section, including the English hash entry. */
-  (location.hash === '#en' ? document.getElementById('en') : document.querySelector('.lang-header'))
-    ?.setAttribute('data-portal-return-anchor', '');
-</script>
 </body>
 </html>
