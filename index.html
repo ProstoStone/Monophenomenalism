@@ -29,6 +29,8 @@
   a:focus-visible{outline:2px solid #d6e8ff;outline-offset:4px}
   .library{max-width:1180px;margin:0 auto;padding:24px 28px 48px}
   .library-top{display:flex;justify-content:flex-end;align-items:center;min-height:44px}
+  .all-projects{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:7px 15px;border:1px solid #3f4b58;border-radius:8px;font-size:13px;font-weight:550;color:var(--muted);background:#1b2128;transition:background .15s,color .15s,border-color .15s}
+  .all-projects:hover{background:#293440;color:var(--fg);border-color:#647e9c}
   .intro{text-align:center;margin:24px auto 34px;max-width:860px}
   .kicker{display:flex;justify-content:center;align-items:center;gap:8px;margin:0 0 9px;color:var(--gold);font-size:11px;letter-spacing:.085em;text-transform:uppercase;font-weight:650}
   .status-dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 9px #b3d2f744}
@@ -164,7 +166,7 @@
 </head>
 <body>
 <main class="library">
-<div class="library-top" aria-hidden="true"></div>
+<nav class="library-top" aria-label="Все проекты / All projects"><a class="all-projects" href="https://prostostone.github.io/">Все проекты</a></nav>
 <header class="intro">
   <div class="kicker"><span class="status-dot" aria-hidden="true"></span>Основные работы / Original works</div>
   <h1>MONOPHENOMENALISM</h1>
