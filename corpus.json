@@ -40,7 +40,8 @@
           "doi": "10.5281/zenodo.23461875",
           "datePublished": "2026-10"
         }
-      ]
+      ],
+      "role": "research-model"
     },
     {
       "id": "monophenomenalism",
@@ -76,7 +77,8 @@
           "doi": "10.5281/zenodo.23462332",
           "datePublished": "2026-10"
         }
-      ]
+      ],
+      "role": "position"
     },
     {
       "id": "working_map",
@@ -112,7 +114,19 @@
           "doi": "10.5281/zenodo.23651632",
           "datePublished": "2026-10-25"
         }
-      ]
+      ],
+      "role": "author-guide"
     }
-  ]
+  ],
+  "sourceGuides": {
+    "ru": "https://prostostone.github.io/Monophenomenalism/ai_guide_ru.txt",
+    "en": "https://prostostone.github.io/Monophenomenalism/ai_guide_en.txt",
+    "index": "https://prostostone.github.io/Monophenomenalism/llms.txt"
+  },
+  "projectCatalog": "https://prostostone.github.io/projects/catalog.json",
+  "publicationCatalogs": {
+    "preprints": "https://prostostone.github.io/Monophenomenalism/preprints.html",
+    "zenodo": "https://prostostone.github.io/Monophenomenalism/zenodo.html",
+    "philarchive": "https://prostostone.github.io/Monophenomenalism/philarchive.html"
+  }
 }
