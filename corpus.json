@@ -41,7 +41,39 @@
           "datePublished": "2026-10"
         }
       ],
-      "role": "research-model"
+      "role": "research-model",
+      "archiveLinks": [
+        {
+          "archive": "Preprints.ru",
+          "language": "ru",
+          "recordUrl": "https://preprints.ru/article/4737",
+          "fileUrl": "https://preprints.ru/files/6051"
+        },
+        {
+          "archive": "Zenodo",
+          "language": "ru",
+          "recordUrl": "https://zenodo.org/records/23251395",
+          "fileUrl": "https://zenodo.org/records/23251395/files/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%20%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F.%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%B2%D0%B8%D0%BA%20v2.%D0%A1%20%D0%B0%D0%BD%D0%BD%D0%BE%D1%82%D0%B0%D1%86%D0%B8%D0%B5%D0%B9.docx?download=1"
+        },
+        {
+          "archive": "Zenodo",
+          "language": "en",
+          "recordUrl": "https://zenodo.org/records/23461875",
+          "fileUrl": "https://zenodo.org/records/23461875/files/Model%20of%20the%20Phenomenon.%20English%20Translation.%20Draft%20v2.pdf?download=1"
+        },
+        {
+          "archive": "PhilArchive",
+          "language": "ru",
+          "recordUrl": "https://philarchive.org/rec/DUDMOT",
+          "fileUrl": "https://philarchive.org/archive/DUDMOT"
+        },
+        {
+          "archive": "PhilArchive",
+          "language": "en",
+          "recordUrl": "https://philarchive.org/rec/DUDMOT-3",
+          "fileUrl": "https://philarchive.org/archive/DUDMOT-3"
+        }
+      ]
     },
     {
       "id": "monophenomenalism",
@@ -78,7 +110,39 @@
           "datePublished": "2026-10"
         }
       ],
-      "role": "position"
+      "role": "position",
+      "archiveLinks": [
+        {
+          "archive": "Preprints.ru",
+          "language": "ru",
+          "recordUrl": "https://preprints.ru/article/4996",
+          "fileUrl": "https://preprints.ru/files/6125"
+        },
+        {
+          "archive": "Zenodo",
+          "language": "ru",
+          "recordUrl": "https://zenodo.org/records/23375020",
+          "fileUrl": "https://zenodo.org/records/23375020/files/%D0%9C%D0%BE%D0%BD%D0%BE%D1%84%D0%B5%D0%BD%D0%BE%D0%BC%D0%B5%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%BC.%20%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%B2%D0%B8%D0%BA%20v1.docx?download=1"
+        },
+        {
+          "archive": "Zenodo",
+          "language": "en",
+          "recordUrl": "https://zenodo.org/records/23462332",
+          "fileUrl": "https://zenodo.org/records/23462332/files/Monophenomenalism.%20English%20Translation.%20Draft%20v1.pdf?download=1"
+        },
+        {
+          "archive": "PhilArchive",
+          "language": "ru",
+          "recordUrl": "https://philarchive.org/rec/DUDMYI",
+          "fileUrl": "https://philarchive.org/archive/DUDMYI"
+        },
+        {
+          "archive": "PhilArchive",
+          "language": "en",
+          "recordUrl": "https://philarchive.org/rec/DUDMET-2",
+          "fileUrl": "https://philarchive.org/archive/DUDMET-2"
+        }
+      ]
     },
     {
       "id": "working_map",
@@ -115,7 +179,39 @@
           "datePublished": "2026-10-25"
         }
       ],
-      "role": "author-guide"
+      "role": "author-guide",
+      "archiveLinks": [
+        {
+          "archive": "Preprints.ru",
+          "language": "ru",
+          "recordUrl": "https://preprints.ru/article/5088",
+          "fileUrl": "https://preprints.ru/files/6308"
+        },
+        {
+          "archive": "Zenodo",
+          "language": "ru",
+          "recordUrl": "https://zenodo.org/records/23650495",
+          "fileUrl": "https://zenodo.org/records/23650495/files/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B0%D1%8F_%D0%BA%D0%B0%D1%80%D1%82%D0%B0_%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C_%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_v2_0.docx?download=1"
+        },
+        {
+          "archive": "Zenodo",
+          "language": "en",
+          "recordUrl": "https://zenodo.org/records/23651632",
+          "fileUrl": "https://zenodo.org/records/23651632/files/Working_Map_Model_of_the_Phenomenon_and_Monophenomenalism_v2_0.docx?download=1"
+        },
+        {
+          "archive": "PhilArchive",
+          "language": "ru",
+          "recordUrl": "https://philarchive.org/rec/DUDQQM",
+          "fileUrl": "https://philarchive.org/archive/DUDQQM"
+        },
+        {
+          "archive": "PhilArchive",
+          "language": "en",
+          "recordUrl": "https://philarchive.org/rec/DUDWMM",
+          "fileUrl": "https://philarchive.org/archive/DUDWMM"
+        }
+      ]
     }
   ],
   "sourceGuides": {
@@ -128,5 +224,6 @@
     "preprints": "https://prostostone.github.io/Monophenomenalism/preprints.html",
     "zenodo": "https://prostostone.github.io/Monophenomenalism/zenodo.html",
     "philarchive": "https://prostostone.github.io/Monophenomenalism/philarchive.html"
-  }
+  },
+  "archiveLinksScope": "Archive record and file links as listed in the publication catalogs, grouped by work and language. Archived files may be different versions or formats; these links do not assert byte-for-byte identity with the local fullText or pdf."
 }
