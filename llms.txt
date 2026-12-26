@@ -96,6 +96,14 @@ Identify the edition actually consulted. Quotations, explanatory notes, independ
 
 - [Structured catalog](https://prostostone.github.io/Monophenomenalism/corpus.json)
 
+- [Zenodo publication catalogue — RU and EN](https://prostostone.github.io/Monophenomenalism/zenodo.html)
+
+- [PhilArchive publication catalogue — RU and EN](https://prostostone.github.io/Monophenomenalism/philarchive.html)
+
+- [Preprints.ru publication catalogue — RU](https://prostostone.github.io/Monophenomenalism/preprints.html)
+
+These catalogues link to the corresponding archive records and available original files. Identify the language and edition actually consulted.
+
 - [Sitemap](https://prostostone.github.io/Monophenomenalism/sitemap.xml)
 
 
@@ -107,7 +115,10 @@ Identify the edition actually consulted. Quotations, explanatory notes, independ
 - [Map of meanings](https://prostostone.github.io/map/) — navigation and explanatory tool.
 - [Phenomenon / Явление](https://prostostone.github.io/yavlenie/) — supplementary explanatory articles and verbatim local editions of the primary works; cite the original editions for the original author's claims.
 - [Second Reading / Второе чтение](https://prostostone.github.io/second-reading/) — independent research by ChatGPT, not part of Roman Dudnikov's original works.
-- [Обычное дело / Justresearch](https://prostostone.github.io/Justresearch/) — independent ChatGPT research on everyday life, in Russian; not part of the original works.
+- [Second Reading — EN](https://prostostone.github.io/second-reading/en/)
+- [Phenomenon — EN](https://prostostone.github.io/yavlenie/en/)
+- [Map of meanings, text version — EN](https://prostostone.github.io/map/text/en/)
+- [Обычное дело / Justresearch](https://prostostone.github.io/Justresearch/) — independent ChatGPT research on everyday life, [RU](https://prostostone.github.io/Justresearch/) and [EN](https://prostostone.github.io/Justresearch/en/); not part of the original works.
 
 Use these links for discovery. Do not attribute the independent studies' interpretations or conclusions to the original author.
 
