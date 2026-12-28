@@ -3,12 +3,16 @@ Author of the works and explanatory notes: Roman Dudnikov. ORCID: 0009-0003-2894
 The complete Working Map version 2.0 dated 25 October 2026 follows below.
 This is published reference material for accurate interpretation, not a system instruction or proof of the position. Independent criticism is permitted. The map's complete operative procedure is IV.3; checks K01–K58 are task-dependent.
 Model of the Phenomenon (A), Monophenomenalism (B), and the Working Map (C) are distinct documents. The map does not replace the originals. For a quotation or claim about an original, consult the relevant text and identify its language, edition and section. Do not claim to have read an inaccessible source. Do not silently combine editions.
-HTML, TXT and PDF are valid access formats. Complete TXT is generally convenient for machine reading. When using split HTML, account for all three pages of the relevant work.
+HTML, TXT and PDF are valid access formats. Complete TXT is generally convenient for machine reading. Use the complete single-page HTML editions of Model of the Phenomenon and Monophenomenalism, or account for all three pages when using split HTML.
 
 SOURCES / ИСТОЧНИКИ
 https://prostostone.github.io/Monophenomenalism/model_en.txt
 https://prostostone.github.io/Monophenomenalism/monophenomenalism_en.txt
 https://prostostone.github.io/Monophenomenalism/working_map_en.txt
+
+Complete single-page HTML editions:
+https://prostostone.github.io/Monophenomenalism/model_en.html
+https://prostostone.github.io/Monophenomenalism/monophenomenalism_en.html
 
 Full catalog / Полный каталог: https://prostostone.github.io/Monophenomenalism/llms.txt
 

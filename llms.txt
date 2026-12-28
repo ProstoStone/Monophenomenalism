@@ -21,6 +21,8 @@ Identify the edition actually consulted. Quotations, explanatory notes, independ
 
 - [PDF — RU](https://prostostone.github.io/Monophenomenalism/model.pdf)
 
+- [HTML — RU, complete text on one page](https://prostostone.github.io/Monophenomenalism/model.html)
+
 - [HTML — RU, part 1/3](https://prostostone.github.io/Monophenomenalism/model-1.html)
 
 - [HTML — RU, part 2/3](https://prostostone.github.io/Monophenomenalism/model-2.html)
@@ -30,6 +32,8 @@ Identify the edition actually consulted. Quotations, explanatory notes, independ
 - [Complete text — EN](https://prostostone.github.io/Monophenomenalism/model_en.txt)
 
 - [PDF — EN](https://prostostone.github.io/Monophenomenalism/Model%20of%20the%20Phenomenon.%20English%20Translation.%20Draft%20v2.pdf)
+
+- [HTML — EN, complete text on one page](https://prostostone.github.io/Monophenomenalism/model_en.html)
 
 - [HTML — EN, part 1/3](https://prostostone.github.io/Monophenomenalism/model_en-1.html)
 
@@ -46,6 +50,8 @@ Identify the edition actually consulted. Quotations, explanatory notes, independ
 
 - [PDF — RU](https://prostostone.github.io/Monophenomenalism/monophenomenalism.pdf)
 
+- [HTML — RU, complete text on one page](https://prostostone.github.io/Monophenomenalism/monophenomenalism.html)
+
 - [HTML — RU, part 1/3](https://prostostone.github.io/Monophenomenalism/monophenomenalism-1.html)
 
 - [HTML — RU, part 2/3](https://prostostone.github.io/Monophenomenalism/monophenomenalism-2.html)
@@ -55,6 +61,8 @@ Identify the edition actually consulted. Quotations, explanatory notes, independ
 - [Complete text — EN](https://prostostone.github.io/Monophenomenalism/monophenomenalism_en.txt)
 
 - [PDF — EN](https://prostostone.github.io/Monophenomenalism/Monophenomenalism.%20English%20Translation.%20Draft%20v1.pdf)
+
+- [HTML — EN, complete text on one page](https://prostostone.github.io/Monophenomenalism/monophenomenalism_en.html)
 
 - [HTML — EN, part 1/3](https://prostostone.github.io/Monophenomenalism/monophenomenalism_en-1.html)
 
@@ -110,7 +118,7 @@ These catalogues link to the corresponding archive records and available origina
 ## Related projects — navigation, not original works
 
 - [All projects — RU](https://prostostone.github.io/)
-- [All projects — EN](https://prostostone.github.io/#en)
+- [All projects — EN](https://prostostone.github.io/en/)
 - [Ecosystem machine index](https://prostostone.github.io/llms.txt)
 - [Map of meanings](https://prostostone.github.io/map/) — navigation and explanatory tool.
 - [Phenomenon / Явление](https://prostostone.github.io/yavlenie/) — supplementary explanatory articles and verbatim local editions of the primary works; cite the original editions for the original author's claims.
