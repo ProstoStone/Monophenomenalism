@@ -33,8 +33,10 @@ h3{font-size:22px;line-height:1.28;letter-spacing:-.02em;margin:0 0 5px;font-wei
 .links a:hover{border-color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 @media(max-width:760px){main{max-width:600px;padding:20px 16px 36px}.cards{grid-template-columns:minmax(0,1fr);gap:12px}.card{padding:18px}}
 </style>
+<link rel="stylesheet" href="https://prostostone.github.io/assets/ecosystem-footer.css">
+<style>footer.ecosystem-footer .es-footer-label{white-space:normal;overflow-wrap:anywhere}</style>
 </head>
-<body>
+<body id="top">
 <main>
   <nav aria-label="Навигация / Navigation"><a class="back" href="index.html"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M10 3.5 5.5 8 10 12.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Назад</span></a></nav>
   <header>
@@ -100,6 +102,18 @@ h3{font-size:22px;line-height:1.28;letter-spacing:-.02em;margin:0 0 5px;font-wei
       </article>
     </div>
   </section>
+<footer class="ecosystem-footer">
+<div class="es-footer-local">
+  <strong class="es-footer-local-title">PhilArchive</strong>
+  <p class="es-footer-local-note">Роман Дудников · Roman Dudnikov</p>
+  <nav class="es-footer-local-links" aria-label="Ссылки этой страницы / Page links"><a href="llms.txt" type="text/plain">Индекс библиотеки / Library index (TXT)</a> <a href="#top">Наверх / Back to top ↑</a></nav>
+</div>
+<div class="es-footer-common">
+  <nav class="es-footer-group" aria-label="Экосистема / Ecosystem"><span class="es-footer-label">Экосистема / Ecosystem</span><div class="es-footer-links"><a href="/" lang="ru">Все проекты</a> <a href="/en/" lang="en">All projects</a> <a href="/Monophenomenalism/index.html">Основные работы / Original works</a> <a href="/map/" lang="ru">Карта смыслов</a> <a href="/map/en.html" lang="en">Semantic Map</a> <a href="/search/">Задай вопрос / Ask a Question</a></div></nav>
+  <nav class="es-footer-group" aria-label="Публикации / Publications"><span class="es-footer-label">Публикации / Publications</span><div class="es-footer-links"><a href="/Monophenomenalism/texts.html">Полные тексты / Full texts</a> <a href="/Monophenomenalism/preprints.html">preprints.ru</a> <a href="/Monophenomenalism/zenodo.html">Zenodo</a> <a href="/Monophenomenalism/philarchive.html">PhilArchive</a> <a href="https://orcid.org/0009-0003-2894-7386" target="_blank" rel="noopener noreferrer">ORCID</a> <a href="https://philpeople.org/profiles/roman-dudnikov" target="_blank" rel="noopener noreferrer">PhilPeople</a></div></nav>
+  <nav class="es-footer-group" aria-label="Для ИИ / For AI"><span class="es-footer-label">Для ИИ / For AI</span><div class="es-footer-links"><a href="/ai_guide_ru.txt" lang="ru">AI RU</a> <a href="/ai_guide_en.txt" lang="en">AI EN</a> <a href="/llms.txt">TXT</a> <a href="/projects/catalog.json">JSON</a> <a href="/workspace/#lang=ru&amp;section=start" lang="ru">Workspace RU</a> <a href="/workspace/#lang=en&amp;section=start" lang="en">Workspace EN</a></div></nav>
+</div>
+</footer>
 </main>
 </body>
 </html>
