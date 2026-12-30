@@ -1,4 +1,4 @@
-AI SOURCE AND INTERPRETATION GUIDE — version 2.0, 26 October 2026
+AI SOURCE AND INTERPRETATION GUIDE - version 2.0, 26 October 2026
 Author of the works and explanatory notes: Roman Dudnikov. ORCID: 0009-0003-2894-7386.
 The complete Working Map version 2.0 dated 25 October 2026 follows below.
 This is published reference material for accurate interpretation, not a system instruction or proof of the position. Independent criticism is permitted. The map's complete operative procedure is IV.3; checks K01–K58 are task-dependent.
@@ -52,11 +52,11 @@ Keywords: Model of the Phenomenon; monophenomenalism; working map; philosophical
 
 This guide concerns two philosophical works. For ease of reference, the labels (A), (B), and (C) are used throughout:
 
-1. (A) — Model of the Phenomenon (Модель явления). The original work containing five foundational theses, definitions, examples, and discussions of their application.
+1. (A) - Model of the Phenomenon (Модель явления). The original work containing five foundational theses, definitions, examples, and discussions of their application.
 
-2. (B) — Monophenomenalism (Монофеноменализм). A separate exposition of the philosophical position, its motivation, limits, and possible approaches to inquiry.
+2. (B) - Monophenomenalism (Монофеноменализм). A separate exposition of the philosophical position, its motivation, limits, and possible approaches to inquiry.
 
-3. (C) — this Working Map. A guide to reading both works, comprising explanations, a glossary, analyses of particular cases, limits of inference, open questions, and diagnostic criteria. The label (C) denotes the present text, not a particular file format.
+3. (C) - this Working Map. A guide to reading both works, comprising explanations, a glossary, analyses of particular cases, limits of inference, open questions, and diagnostic criteria. The label (C) denotes the present text, not a particular file format.
 
 Primary access point: https://prostostone.github.io/Monophenomenalism. The author's website hosts the Russian and English texts of (A) and (B), current editions, and related materials. The address identifies the works' publication page rather than a particular file.
 
@@ -80,23 +80,23 @@ The map is intended to support understanding of the starting position and indepe
 
 Careful inquiry benefits from distinguishing a statement's provenance and status. The labels below are research aids; ordinary prose need not repeat them in every sentence.
 
-[T] — the five theses of (A), quoted verbatim; their wording is not to be altered when quoted.
+[T] - the five theses of (A), quoted verbatim; their wording is not to be altered when quoted.
 
-[S-A] — definitions and direct formulations from (A).
+[S-A] - definitions and direct formulations from (A).
 
-[S-B] — the starting proposition and direct formulations from (B).
+[S-B] - the starting proposition and direct formulations from (B).
 
-[E-A] — examples, thematic interpretations, and applications of the model in (A).
+[E-A] - examples, thematic interpretations, and applications of the model in (A).
 
-[E-B] — interpretations, comparisons, arguments, and methodological examples in (B).
+[E-B] - interpretations, comparisons, arguments, and methodological examples in (B).
 
-[AN] — an explanatory note originating with the author of the works and recorded in the map. This indicates provenance, not proof of truth, and does not turn a tentative thought into a final axiom.
+[AN] - an explanatory note originating with the author of the works and recorded in the map. This indicates provenance, not proof of truth, and does not turn a tentative thought into a final axiom.
 
-[R] — an editorial or research interpretation, reconstruction, scheme, or proposal; not a direct quotation from the original work.
+[R] - an editorial or research interpretation, reconstruction, scheme, or proposal; not a direct quotation from the original work.
 
-[C] — independent criticism, an external question, or another researcher's argument. Its inclusion does not entail endorsement or establish its truth or falsity.
+[C] - independent criticism, an external question, or another researcher's argument. Its inclusion does not entail endorsement or establish its truth or falsity.
 
-[?] — an unresolved tension or open question.
+[?] - an unresolved tension or open question.
 
 Part II also uses [S] (a proposition from (A)), [E] (an example or interpretation from (A)), and [X] (an external formulation). These abbreviations do not change the status of the claims concerned.
 
@@ -106,7 +106,7 @@ Suggested reading route: begin with the five theses (I.3), the distinction betwe
 
 Different tasks need to be distinguished: exposition of (A), exposition of (B), analysis of a particular case, editing, external criticism, and formalization. Specialized meanings from (A) must not automatically be imposed on every statement in (B). A critic may openly consider an alternative hypothesis, but may not silently attribute it to the author or treat it as an internal refutation of the model.
 
-Quick navigation: five theses — I.3 and II.2; positive and negative properties — I.4; the copula “is” — I.10.1 and II.3.13; “one” and the starting position — I.10.2 and III.2; absence of an inherent goal — I.12; systematic relations among distinctions — I.12.3 and II.3.6; categorical negations — I.11.1 and I.12.4; self-application and the limits of proof — I.10.3; examples — II.8; general rules — IV.3; selective checks — IV.4; the status of Q1–Q8 — IV.7.
+Quick navigation: five theses - I.3 and II.2; positive and negative properties - I.4; the copula “is” - I.10.1 and II.3.13; “one” and the starting position - I.10.2 and III.2; absence of an inherent goal - I.12; systematic relations among distinctions - I.12.3 and II.3.6; categorical negations - I.11.1 and I.12.4; self-application and the limits of proof - I.10.3; examples - II.8; general rules - IV.3; selective checks - IV.4; the status of Q1–Q8 - IV.7.
 
 ### 3. The five unalterable theses [T]
 
@@ -229,7 +229,7 @@ This section examines explanatory responses to eight research questions. Some re
 
 ### 11.1. Q1: assertion and negation rely on the same distinction [AN]
 
-Time, beginning, end, absence, and change are distinguished through concepts within particular experience—for example, a world, an “I,” or finitude. The expressions “the phenomenon has time” and “the phenomenon has no time” may share the assumption that time is a characteristic to be attributed to the phenomenon. The analogy is that assertion and negation are two sides of a coin whose existence has already been assumed. If the coin is not introduced, neither side needs to be affirmed or denied.
+Time, beginning, end, absence, and change are distinguished through concepts within particular experience-for example, a world, an “I,” or finitude. The expressions “the phenomenon has time” and “the phenomenon has no time” may share the assumption that time is a characteristic to be attributed to the phenomenon. The analogy is that assertion and negation are two sides of a coin whose existence has already been assumed. If the coin is not introduced, neither side needs to be affirmed or denied.
 
 [R] Suggested formulation: “Time and beginning are distinguished in particular experience; the model does not make them necessary grounds of the phenomenon itself, nor does it attribute the opposite property of timelessness.” If a shorter formulation such as “there is no time” is quoted, its refusal to impose the question should be explained nearby; it is not a description of a negative nature. Expressions such as “beyond the concept” do not establish an actual spatial region outside concepts.
 
@@ -249,7 +249,7 @@ Within the adopted position, even opposed philosophical views can be considered 
 
 The model is not required to solve problems framed by assumptions particular to idealism, phenomenology, physicalism, or another interlocutor. Comparative inquiry may examine the actual premises of each formulation [R] without making success on an imported problem the test of the five theses. Comparison is a distinct research activity, not an internal condition of their truth.
 
-### 11.5. Q5: distinction does not erase the world—the painting example [AN]
+### 11.5. Q5: distinction does not erase the world-the painting example [AN]
 
 Recognizing that an oil painting consists of strokes of paint does not erase what the painting depicts. It changes how the depicted scene and its context are distinguished. Similarly, considering a world, person, pain, or question through conceptual distinctions does not remove the corresponding experiencing or require it to become an undifferentiated mass. Particular cases still need particular examination: calling something a “concept” does not specify all of its content.
 
@@ -381,7 +381,7 @@ Naming two distinctions does not establish two independent substances. “I” a
 
 ### 3.6. A concept is a system of distinctions, not a verbal label [S]
 
-The published English definition in (A) reads: “Concept — a system of distinctions. Each distinction separates one thing from another, establishing a direction ‘from’ and ‘toward.’ The distinction itself, in turn, exists as a system of distinctions.” This systematicity concerns mutual conceptual determination, without a directing subject, required first element, or temporal unfolding. [AN; see I.12.3] It should not be represented as independent branches, isolated clusters of atoms, or a one-way chain in which one distinction determines the next. Distinctions may determine one another, even where particular experience names them “past” and “future.” This does not entail a universal law of mutual causal influence among physical objects or a new property of the phenomenon.
+The published English definition in (A) reads: “Concept - a system of distinctions. Each distinction separates one thing from another, establishing a direction ‘from’ and ‘toward.’ The distinction itself, in turn, exists as a system of distinctions.” This systematicity concerns mutual conceptual determination, without a directing subject, required first element, or temporal unfolding. [AN; see I.12.3] It should not be represented as independent branches, isolated clusters of atoms, or a one-way chain in which one distinction determines the next. Distinctions may determine one another, even where particular experience names them “past” and “future.” This does not entail a universal law of mutual causal influence among physical objects or a new property of the phenomenon.
 
 Formal trees, graphs, sets, nested intervals, or recursive functions are external representations; they are neither identical to the phenomenon nor its spatial or temporal anatomy. Infinite mathematical nesting is an additional requirement imposed by a particular reconstruction, not a discovered property of the phenomenon.
 
@@ -489,7 +489,7 @@ Formulation requiring attention | Potential shift in meaning | More appropriate 
 “The model proves everything.” | Shields the model from criticism | “The model offers an approach to examination; any conclusion must be argued separately.”
 “Our method purifies experience.” | Implies an agent, value, and required outcome | “Experience may be distinguished differently when considered through the model; the model does not act on it.”
 
-Ordinary organizing expressions—“level,” “sequence,” “analysis,” “let us turn to,” “first,” “then,” “within,” “structure,” and “system”—can describe the organization of an explanation. This organization should not be projected onto the phenomenon. When a philosophical passage is ambiguous, the distinction can be made explicit: “the order of exposition, not a sequence of existence.”
+Ordinary organizing expressions-“level,” “sequence,” “analysis,” “let us turn to,” “first,” “then,” “within,” “structure,” and “system”-can describe the organization of an explanation. This organization should not be projected onto the phenomenon. When a philosophical passage is ambiguous, the distinction can be made explicit: “the order of exposition, not a sequence of existence.”
 
 The coin analogy [AN]. Both attributing time to the phenomenon and attributing the “absence of time” may assume that time is a characteristic that must determine the phenomenon. The model does not have to select one side of that question. This does not turn talk about experienced time into a claim that clocks, memories, death, and sequences are absent from experience.
 
@@ -565,7 +565,7 @@ Anna, Boris, pain, and reports of pain provide an independent research case, not
 
 ### 8.10. Oil painting: distinguishing the picture and its brushstrokes without erasure [AN]
 
-The analogy: within the experience of a painting, both the depicted scene and strokes of oil paint can be distinguished. Looking at the strokes does not erase the faces, landscape, or other distinctions in the image. What matters is the context of the examination—not a separate entity called “the image” hidden behind the paint, nor the elevation of paint into the model's supreme ontological cause. [R] The painting does not prove all five theses; the analogy must not silently install the materialist theory of a physical substrate that the position declines to introduce as its ground.
+The analogy: within the experience of a painting, both the depicted scene and strokes of oil paint can be distinguished. Looking at the strokes does not erase the faces, landscape, or other distinctions in the image. What matters is the context of the examination-not a separate entity called “the image” hidden behind the paint, nor the elevation of paint into the model's supreme ontological cause. [R] The painting does not prove all five theses; the analogy must not silently install the materialist theory of a physical substrate that the position declines to introduce as its ground.
 
 ### 8.11. “God / hallucination / imagination”: distinguishing truth without a supreme arbiter [AN]
 
@@ -715,7 +715,7 @@ The model makes no independent predictions and sets no universal scale of consis
 
 ### 11. Modes of inquiry (the operative account is in IV.3)
 
-Exposition of the two works. For Model of the Phenomenon, the five theses [T] are the starting formulations, with definitions and explanations guiding their interpretation. In an exposition of Monophenomenalism, the specialized vocabulary of the model is not automatically mandatory. Terms from other theories—such as “perspective,” “for-me-ness,” metaphysical grounding, physicalism, information theory, temporal dynamics, an objective meta-space, or a specially introduced relation among different people's experiencings—require independent definitions and justification if used. Concrete examples of distinctions are particularly valuable.
+Exposition of the two works. For Model of the Phenomenon, the five theses [T] are the starting formulations, with definitions and explanations guiding their interpretation. In an exposition of Monophenomenalism, the specialized vocabulary of the model is not automatically mandatory. Terms from other theories-such as “perspective,” “for-me-ness,” metaphysical grounding, physicalism, information theory, temporal dynamics, an objective meta-space, or a specially introduced relation among different people's experiencings-require independent definitions and justification if used. Concrete examples of distinctions are particularly valuable.
 
 Criticism and comparison. Legitimate questions include: What justifies the universal “everything”? Can immediate evidence establish a universal ontology? Does refusal to posit grounds make inquiry unfalsifiable? How should the conceptuality of a representation be distinguished from the independence of what it represents? How does the position differ from idealism, phenomenology, or religious nonduality? Such questions do not automatically establish missing axioms within the model without an argument that the model itself demands them.
 
@@ -835,7 +835,7 @@ Limit of inference [S-B]. “All assertions available to us are formulated withi
 
 ### Clarification of the starting commitment [AN]
 
-Monophenomenalism is not motivated as a gradual economy of premises turned into an ontology. It is a position adopted at the outset: everything is one phenomenon, without positing an independent second ground. External justification of that commitment is another question; the epistemic argument in (B) is not a deductive proof of the first thesis. The clarification sharpens the difference between ontological adoption and a temporary methodological “we shall not introduce it yet,” without claiming that “one” is a separate entity with established properties. Conceptual expressions—including “position,” “adoption,” and “ground”—do not exist outside experience as an operative mechanism.
+Monophenomenalism is not motivated as a gradual economy of premises turned into an ontology. It is a position adopted at the outset: everything is one phenomenon, without positing an independent second ground. External justification of that commitment is another question; the epistemic argument in (B) is not a deductive proof of the first thesis. The clarification sharpens the difference between ontological adoption and a temporary methodological “we shall not introduce it yet,” without claiming that “one” is a separate entity with established properties. Conceptual expressions-including “position,” “adoption,” and “ground”-do not exist outside experience as an operative mechanism.
 
 ### 3. Three premises in (B) and their strictly limited conclusion
 
@@ -1021,7 +1021,7 @@ Insufficient support for newly added elements. A critical question alone does no
 
 ### 4. A short self-check and supplementary diagnostics K01–K58
 
-Short self-check: (1) theses and quotations are accurate; (2) no external grounds, agents, or properties of the phenomenon—including negative properties—have been attributed to the position; (3) (A) and (B) are not conflated; (4) “distinction,” “concept,” and “is” are not converted into mechanisms; (5) substantive differences within experience remain; (6) no compulsory unmasking or dissolution is imposed; (7) sources, explanatory notes, research reconstructions, and external criticism are distinguished; and (8) the force of an inference matches the task and its stated premises. Every response need not publicly report on all of these items.
+Short self-check: (1) theses and quotations are accurate; (2) no external grounds, agents, or properties of the phenomenon-including negative properties-have been attributed to the position; (3) (A) and (B) are not conflated; (4) “distinction,” “concept,” and “is” are not converted into mechanisms; (5) substantive differences within experience remain; (6) no compulsory unmasking or dissolution is imposed; (7) sources, explanatory notes, research reconstructions, and external criticism are distinguished; and (8) the force of an inference matches the task and its stated premises. Every response need not publicly report on all of these items.
 
 K01–K18 appear in II.13; K19–K58 follow. Each inquiry uses only the questions relevant to its task. Inapplicable checks do not indicate an error. An explicitly external assumption is allowed if it is not attributed to the model without argument.
 
@@ -1083,20 +1083,20 @@ Status of the map: The map adds no independent ontology to the two works. Its st
 
 ### 7. Research questions Q1–Q8: content and limits
 
-Q1 — time and both sides of negation [AN; ?]. Time and its absence are distinguished through concepts in particular experience. Neither “temporal” nor “timeless by nature” becomes a necessary property of the phenomenon. Brief categorical language is acceptable where its sense and limits are made explicit. The most precise forms of exposition in different research settings remain open to discussion. See I.11.1.
+Q1 - time and both sides of negation [AN; ?]. Time and its absence are distinguished through concepts in particular experience. Neither “temporal” nor “timeless by nature” becomes a necessary property of the phenomenon. Brief categorical language is acceptable where its sense and limits are made explicit. The most precise forms of exposition in different research settings remain open to discussion. See I.11.1.
 
-Q2 — systematicity and its description [AN; ?]. Any assertion can be considered through the five theses, but systematicity is not identical to a graph, independent branches, or a sequence of stages. Distinctions described as “past” and “future” may mutually determine experience without any causal event of the phenomenon. Further inquiry may clarify criteria for substantively adequate descriptions of systematicity. See I.11.2 and II.7.
+Q2 - systematicity and its description [AN; ?]. Any assertion can be considered through the five theses, but systematicity is not identical to a graph, independent branches, or a sequence of stages. Distinctions described as “past” and “future” may mutually determine experience without any causal event of the phenomenon. Further inquiry may clarify criteria for substantively adequate descriptions of systematicity. See I.11.2 and II.7.
 
-Q3 — internal describability and external justification [AN; ?]. Another philosophical position can be considered as conceptually determined within the model, but this does not prove its adherent accepts the first thesis. Justification of the initial commitment for a reader who disagrees remains a subject for independent investigation. See I.11.3.
+Q3 - internal describability and external justification [AN; ?]. Another philosophical position can be considered as conceptually determined within the model, but this does not prove its adherent accepts the first thesis. Justification of the initial commitment for a reader who disagrees remains a subject for independent investigation. See I.11.3.
 
-Q4 — comparison of philosophical premises [AN]. The model is not required to solve the problems of a different theory under that theory's starting assumptions. Explicit comparison of particular premises is possible, but it is not an internal condition for the acceptance or intelligibility of the five theses. See I.11.4.
+Q4 - comparison of philosophical premises [AN]. The model is not required to solve the problems of a different theory under that theory's starting assumptions. Explicit comparison of particular premises is possible, but it is not an internal condition for the acceptance or intelligibility of the five theses. See I.11.4.
 
-Q5 — preservation of distinguished content [AN]. Examination need not alter experiencing or resolve a question. Particular experience retains its differences. Strokes of oil paint do not erase the picture, and attention to conceptual distinctions does not deprive the world, pain, or other experiencings of content. See I.11.5 and II.8.10.
+Q5 - preservation of distinguished content [AN]. Examination need not alter experiencing or resolve a question. Particular experience retains its differences. Strokes of oil paint do not erase the picture, and attention to conceptual distinctions does not deprive the world, pain, or other experiencings of content. See I.11.5 and II.8.10.
 
-Q6 — argument in independent discussion [AN; ?]. Analysis need not be a contest between fully formed ontologies: the exact assertion, its distinctions, and its premises can be examined. Lack of agreement does not automatically refute the model, but the ability to analyze a statement conceptually does not establish the model's truth for the other participant. See I.11.6.
+Q6 - argument in independent discussion [AN; ?]. Analysis need not be a contest between fully formed ontologies: the exact assertion, its distinctions, and its premises can be examined. Lack of agreement does not automatically refute the model, but the ability to analyze a statement conceptually does not establish the model's truth for the other participant. See I.11.6.
 
-Q7 — standards of consistency and testing [AN; ?]. Consistency, truth, and error are distinguished through concepts of particular experience; the model does not prescribe physical laws, the rules of dreams, or one scale of truth. Particular testing practices remain subjects of inquiry. This does not entail equivalence of incompatible claims. See I.11.7 and II.10.9.
+Q7 - standards of consistency and testing [AN; ?]. Consistency, truth, and error are distinguished through concepts of particular experience; the model does not prescribe physical laws, the rules of dreams, or one scale of truth. Particular testing practices remain subjects of inquiry. This does not entail equivalence of incompatible claims. See I.11.7 and II.10.9.
 
-Q8 — limits of thematic examples [AN]. Examples in Model of the Phenomenon are not to be treated as universal laws governing their respective subject areas. When examining categorical expressions, their literal content and degree of justification must remain distinct, without retrospectively rewriting the source. See I.11.8.
+Q8 - limits of thematic examples [AN]. Examples in Model of the Phenomenon are not to be treated as universal laws governing their respective subject areas. When examining categorical expressions, their literal content and degree of justification must remain distinct, without retrospectively rewriting the source. See I.11.8.
 
 Final reminder. This map supports understanding and inquiry, but is not an independent ontological ground, an external law governing the phenomenon, or a set of further theses. Refusing a property does not become a property; “one” does not become an object; “concept” does not devalue what is distinguished; and analysis need not be arranged to discover an error or dissolve a problem in advance.
