@@ -1,10 +1,8 @@
 name: Deploy website to GitHub Pages
 
 on:
-  # Trigger the workflow every time you push to the `main` branch
-  push:
-    branches: ['main']
-  # Allows you to run this workflow manually from the Actions tab on GitHub
+  # The public library is deployed independently by the branch Pages build.
+  # Retain the former Hugo deployment only for explicit manual use.
   workflow_dispatch:
 
 # Provide permission to clone the repo and deploy it to GitHub Pages
