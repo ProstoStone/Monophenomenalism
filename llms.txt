@@ -79,6 +79,7 @@ Identify the edition actually consulted. Quotations, explanatory notes, independ
 
 - [PDF - RU](https://prostostone.github.io/Monophenomenalism/working_map.pdf)
 
+- [HTML - RU, complete text on one page](https://prostostone.github.io/Monophenomenalism/working_map.html)
 - [HTML - RU, part 1/3](https://prostostone.github.io/Monophenomenalism/working_map-1.html)
 
 - [HTML - RU, part 2/3](https://prostostone.github.io/Monophenomenalism/working_map-2.html)
@@ -89,6 +90,7 @@ Identify the edition actually consulted. Quotations, explanatory notes, independ
 
 - [PDF - EN](https://prostostone.github.io/Monophenomenalism/working_map_en.pdf)
 
+- [HTML - EN, complete text on one page](https://prostostone.github.io/Monophenomenalism/working_map_en.html)
 - [HTML - EN, part 1/3](https://prostostone.github.io/Monophenomenalism/working_map_en-1.html)
 
 - [HTML - EN, part 2/3](https://prostostone.github.io/Monophenomenalism/working_map_en-2.html)
