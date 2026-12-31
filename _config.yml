@@ -1,0 +1,12 @@
+# The published library is static HTML/TXT/PDF. Keep the former HugoBlox
+# source and demo files in Git, but do not publish them through Jekyll.
+exclude:
+  - content
+  - data
+  - config
+  - layouts
+  - hugoblox.yaml
+  - go.mod
+  - package.json
+  - pnpm-lock.yaml
+  - netlify.toml
