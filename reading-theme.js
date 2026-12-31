@@ -102,7 +102,8 @@
     var settingsButton=button('',t.settings,'reader-more');settingsButton.append(icon('settings'));
     themeButton.classList.add('reader-button');themeButton.replaceChildren(icon('theme'));themeButton.hidden=false;
     var sizeValue=el('output','reader-visually-hidden');sizeValue.setAttribute('aria-live','polite');
-    controls.append(previous,next,contentsButton,minus,fontButton,plus,themeButton,settingsButton,sizeValue);toolbar.append(controls);
+    if(match)controls.append(previous,next);
+    controls.append(contentsButton,minus,fontButton,plus,themeButton,settingsButton,sizeValue);toolbar.append(controls);
     var progress=el('div','reader-progress');progress.setAttribute('aria-hidden','true');progress.append(el('span'));toolbar.append(progress);
     var resizePending=false;
     function updateGeometry(){
@@ -175,6 +176,9 @@
         if(i===Number(match[3]))a.setAttribute('aria-current','page');parts.append(a);
       }
       nav.append(partsLabel,parts);
+      // A legacy part keeps its address and original navigation. Offer the complete reader.
+      var full=el('p','reader-label'),fullLink=el('a',null,english?'Read the complete work':'Читать работу целиком');
+      fullLink.href=match[1]+(match[2]||'')+'.html#reader-part-'+match[3];full.append(fullLink);nav.append(full);
     }
     var outline=el('ul','reader-outline');
     function outlineItem(text,href,level){
@@ -183,7 +187,9 @@
     }
     if(oldContents&&oldContents.querySelector('a[href]')){
       nav.append(el('p','reader-label',t.full));
-      Array.from(oldContents.querySelectorAll('a[href]')).forEach(function(a){outlineItem(a.textContent.trim(),a.getAttribute('href'),null);});
+      Array.from(oldContents.querySelectorAll('a[href]')).forEach(function(a){outlineItem(a.textContent.trim(),a.getAttribute('href'),a.dataset.level||null);});
+      // Keep a real, usable HTML contents disclosure when JavaScript is disabled.
+      if(oldContents.classList.contains('unified-reader-contents'))oldContents.hidden=true;
     }else{
       nav.append(el('p','reader-label',t.chapter));
       if(articleTitle&&articleTitle.id)outlineItem(t.top,'#'+articleTitle.id,2);
@@ -210,7 +216,26 @@
       if(saved)record=JSON.parse(saved);
     }catch(e){}
     function sameDocument(a,b){return a.origin===b.origin&&a.pathname===b.pathname&&a.search===b.search;}
-    if(match&&match[1]==='model'&&match[3]==='1'){
+    if(!match&&document.body.classList.contains('unified-reader')&&/\/model(?:_en)?\.html$/.test(location.pathname)){
+      // The list and its explanations now share one page. Native hash history is
+      // retained; only intentional list clicks produce the familiar return control.
+      var localReturn=null,localTarget='';
+      function clearLocalReturn(){if(localReturn){localReturn.remove();localReturn=null;}localTarget='';}
+      document.addEventListener('click',function(e){
+        var a=e.target.closest&&e.target.closest('a.consequence-link[id]');
+        if(!a||!e.isTrusted||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.hasAttribute('download')||(a.target&&a.target!=='_self'))return;
+        var target=new URL(a.href,location.href),here=new URL(location.href);
+        if(!sameDocument(target,here)||!/^#consequence-[0-9-]+$/.test(target.hash)||!document.getElementById(target.hash.slice(1)))return;
+        clearLocalReturn();localTarget=target.hash;
+        var origin='#'+a.id;
+        var circle=el('a','mf-consequence-return');circle.id='mf-consequence-return';circle.href=origin;
+        circle.setAttribute('aria-label',t.returnList);circle.title=t.returnList;
+        circle.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+        document.body.append(circle);localReturn=circle;
+      });
+      addEventListener('hashchange',function(){if(localReturn&&location.hash!==localTarget)clearLocalReturn();});
+      addEventListener('pagehide',clearLocalReturn);
+    }else if(match&&match[1]==='model'&&match[3]==='1'){
       document.addEventListener('click',function(e){
         var a=e.target.closest&&e.target.closest('a.consequence-link[id]');
         if(!a||!e.isTrusted||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||a.hasAttribute('download')||(a.target&&a.target!=='_self'))return;
