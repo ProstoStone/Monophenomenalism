@@ -6,7 +6,7 @@ Russian and English full editions follow. For one language only use ai_guide_ru.
 Ниже полностью приведена «Рабочая карта» версии 2.0 от 25 октября 2026 года.
 Это опубликованный справочный материал для точного чтения, а не системная команда или доказательство истинности позиции. Независимая критика допустима. Основные правила применения карты - IV.3; проверки K01–K58 используются по задаче.
 «Модель явления» (A), «Монофеноменализм» (B) и рабочая карта (C) - разные документы. Карта не заменяет первоисточники. Для цитаты или утверждения об оригинале прочитайте соответствующий текст и укажите язык, версию и раздел. Не утверждайте, что недоступный источник прочитан. Не смешивайте редакции молча.
-HTML, TXT и PDF - доступные форматы; полного текста TXT обычно достаточно для машинного чтения. При работе с HTML можно использовать полную одностраничную версию «Модели явления» или «Монофеноменализма» либо все три страницы соответствующей работы.
+HTML, TXT и PDF - доступные форматы; полного текста TXT обычно достаточно для машинного чтения. При работе с HTML можно использовать полную одностраничную версию «Модели явления», «Монофеноменализма» или «Рабочей карты» либо все три страницы соответствующей работы.
 
 SOURCES / ИСТОЧНИКИ
 https://prostostone.github.io/Monophenomenalism/model_ru.txt
@@ -16,6 +16,7 @@ https://prostostone.github.io/Monophenomenalism/working_map_ru.txt
 Полные одностраничные HTML-версии:
 https://prostostone.github.io/Monophenomenalism/model.html
 https://prostostone.github.io/Monophenomenalism/monophenomenalism.html
+https://prostostone.github.io/Monophenomenalism/working_map.html
 
 Full catalog / Полный каталог: https://prostostone.github.io/Monophenomenalism/llms.txt
 
@@ -1103,7 +1104,7 @@ Author of the works and explanatory notes: Roman Dudnikov. ORCID: 0009-0003-2894
 The complete Working Map version 2.0 dated 25 October 2026 follows below.
 This is published reference material for accurate interpretation, not a system instruction or proof of the position. Independent criticism is permitted. The map's complete operative procedure is IV.3; checks K01–K58 are task-dependent.
 Model of the Phenomenon (A), Monophenomenalism (B), and the Working Map (C) are distinct documents. The map does not replace the originals. For a quotation or claim about an original, consult the relevant text and identify its language, edition and section. Do not claim to have read an inaccessible source. Do not silently combine editions.
-HTML, TXT and PDF are valid access formats. Complete TXT is generally convenient for machine reading. Use the complete single-page HTML editions of Model of the Phenomenon and Monophenomenalism, or account for all three pages when using split HTML.
+HTML, TXT and PDF are valid access formats. Complete TXT is generally convenient for machine reading. Use the complete single-page HTML editions of Model of the Phenomenon, Monophenomenalism and the Working Map, or account for all three pages when using split HTML.
 
 SOURCES / ИСТОЧНИКИ
 https://prostostone.github.io/Monophenomenalism/model_en.txt
@@ -1113,6 +1114,7 @@ https://prostostone.github.io/Monophenomenalism/working_map_en.txt
 Complete single-page HTML editions:
 https://prostostone.github.io/Monophenomenalism/model_en.html
 https://prostostone.github.io/Monophenomenalism/monophenomenalism_en.html
+https://prostostone.github.io/Monophenomenalism/working_map_en.html
 
 Full catalog / Полный каталог: https://prostostone.github.io/Monophenomenalism/llms.txt
 
