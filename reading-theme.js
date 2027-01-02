@@ -267,3 +267,108 @@
     update(false);updateGeometry();
   });
 }());
+
+// Optional reverse citations, outside the authored prose and print edition.
+document.addEventListener('DOMContentLoaded', function () {
+  const title = document.querySelector('h1');
+  if (!title || !document.querySelector('.reading-toolbar')) return;
+  const en = document.documentElement.lang === 'en';
+  const labels = en ? {
+    map:'Meaning map', quotation:'Phenomenon · exact quotation', objections:'Criticism',
+    Justresearch:'Research · Justresearch', 'second-reading':'Research · Second reading', yavlenie:'Explanations'
+  } : {
+    map:'Карта смыслов', quotation:'Явление · точная цитата', objections:'Критика',
+    Justresearch:'Исследования · Обычное дело', 'second-reading':'Исследования · Второе чтение', yavlenie:'Пояснения'
+  };
+  const path = location.pathname;
+  if (!/\/(?:model|working_map|monophenomenalism)(?:_en)?(?:-[123])?\.html$/.test(path)) return;
+  const unified = document.body.classList.contains('unified-reader');
+  const top = document.querySelector('.complete-text-link') || title;
+  const toggle = document.createElement('button');
+  toggle.type = 'button';
+  toggle.className = 'mf-related';
+  toggle.setAttribute('aria-pressed','false');
+  const show = en ? 'Show related materials' : 'Показать связанные материалы';
+  toggle.textContent = show;
+  const style = document.createElement('style');
+  style.textContent = '.mf-related{font:inherit;font-size:.88em;color:inherit;text-align:start}button.mf-related{background:none;border:1px solid currentColor;border-radius:.5em;cursor:pointer;padding:.4em .8em;margin:.4em 0}details.mf-related{border-inline-start:2px solid currentColor;padding-inline-start:.85em;margin:.6em 0 1.1em}details.mf-related summary{cursor:pointer}details.mf-related ul{margin:.2em 0 .6em;padding-inline-start:1.4em}@media print{.mf-related{display:none!important}}';
+  document.head.append(style);
+  top.after(toggle);
+  const elements = [];
+  function safeLink(url,label,archive=false) {
+    const a = document.createElement('a');
+    a.textContent = label;
+    const prefix = archive ? 'https://github.com/ProstoStone/' : 'https://prostostone.github.io/';
+    if (url.startsWith(prefix)) a.href = url;
+    return a;
+  }
+  function mount(links) {
+    const groups = new Map();
+    for (const [key,rows] of Object.entries(links)) {
+      const [file,fragment] = key.split('#');
+      const part = unified && file.match(/-([123])\.html$/)?.[1];
+      if (file !== path && !(part && file.replace(/-[123]\.html$/,'.html')===path)) continue;
+      const id = decodeURIComponent(fragment||'');
+      let target = id ? document.getElementById(id) : toggle;
+      if (part) {
+        const start = document.getElementById('reader-part-'+part);
+        const end = document.getElementById('reader-part-'+(Number(part)+1));
+        if (!start) continue;
+        if (!id) target = start;
+        else target = [id,'part-'+part+'-'+id,'part-'+part+'-'+id.replace(/^mf-reader-/,'')]
+          .map(k=>document.getElementById(k)).find(el=>el && (start.compareDocumentPosition(el)&4)
+            && (!end || (el.compareDocumentPosition(end)&4)));
+      }
+      if (!target) continue;
+      const host = target.closest('h1,h2,h3,h4,p,li') || target;
+      if (!groups.has(host)) groups.set(host,new Map());
+      for (const row of rows) groups.get(host).set(JSON.stringify(row),row);
+    }
+    for (const [host,items] of groups) {
+      const box = document.createElement('details');
+      box.className = 'mf-related';
+      const summary = document.createElement('summary');
+      summary.textContent = (host===toggle ? (en?'This page':'К этой странице') : (en?'This section':'К этому разделу'))+' · '+items.size;
+      box.append(summary);
+      for (const [kind,label] of Object.entries(labels)) {
+        const rows = [...items.values()].filter(r=>r[0]===kind);
+        if (!rows.length) continue;
+        const heading = document.createElement('strong');
+        heading.textContent = label;
+        const list = document.createElement('ul');
+        for (const [,name,url,archive] of rows) {
+          const li = document.createElement('li');
+          li.append(safeLink(url,name));
+          if (archive) li.append(' · ',safeLink(archive,en?'Archived source':'Источник в архиве',true));
+          list.append(li);
+        }
+        box.append(heading,list);
+      }
+      if (host.matches('li')) host.append(box);
+      else host.after(box);
+      elements.push(box);
+    }
+  }
+  toggle.onclick = async () => {
+    if (!elements.length) {
+      toggle.disabled = true;
+      toggle.textContent = en?'Loading…':'Загрузка…';
+      try {
+        const response = await fetch('/workspace/registry/health.json');
+        if (!response.ok) throw Error();
+        mount((await response.json()).links);
+      } catch {
+        toggle.textContent = en?'Retry loading materials':'Загрузить материалы повторно';
+        return;
+      } finally {toggle.disabled=false}
+      if (!elements.length) {
+        toggle.textContent = en?'No links recorded for this page':'Для этой страницы пока нет связей';
+        return;
+      }
+    }
+    const visible = toggle.getAttribute('aria-pressed')!=='true';
+    for (const box of elements) box.hidden = !visible;
+    toggle.textContent = visible ? (en?'Hide related materials':'Скрыть связанные материалы') : show;
+    toggle.setAttribute('aria-pressed',String(visible));
+  };
+});
